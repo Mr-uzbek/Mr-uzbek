@@ -8,10 +8,11 @@
 <p align="center">
   <a href="https://maxmudbek.uz"><img src="https://img.shields.io/badge/Website-maxmudbek.uz-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://www.linkedin.com/in/maxmudbek-jumaniyazov/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://t.me/Mrclaudecode"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://t.me/Maxmudbek_jumaniyazov"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
   <a href="mailto:miraclecampchat@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.youtube.com/@MrClaudecode"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <a href="https://www.instagram.com/mrjumaniyazov/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://www.youtube.com/@Maxmudbekuz"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://www.instagram.com/maxmudbekuz/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://x.com/Maxmudbekuz"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
 </p>
 
 ---
@@ -34,9 +35,19 @@
 | **LifeOS** | Personal productivity app: calendar, goals, routines, finance, notes | Next.js 15, Prisma, PostgreSQL |
 | **Savdo Boshqaruv** | Retail store management SaaS with admin panel and Telegram integration | React, Express, PostgreSQL |
 | **University KPI System** | KPI tracking and management for university staff | React, TypeScript, shadcn/ui, TanStack Query |
-| **[Modern CMS](https://github.com/Mr-uzbek/Modern_CMS_Python)** | Content management system with JWT auth, comments and media | Python, FastAPI, Docker |
+| **[Modern CMS](https://github.com/maxmudbekuz/Modern_CMS_Python)** | Content management system with JWT auth, comments and media | Python, FastAPI, Docker |
 
 <sub>Most of these are client projects, so their source code is private.</sub>
+
+### 📚 Currently learning in public
+
+| Challenge | What I do every day |
+|---|---|
+| **[36-Day JavaScript Challenge](https://github.com/maxmudbekuz/36-day-javascript-challenge)** | The Complete JavaScript Course, 8 hours a day: code, exercises and notes |
+| **[Codewars](https://github.com/maxmudbekuz/CodeWars)** | 10 katas a day, solved on my own |
+| **[50 Projects in 50 Days](https://github.com/maxmudbekuz/50-projects-in-50-days)** | One HTML, CSS & JavaScript mini project every day |
+
+I explain what I learn in Uzbek on [YouTube](https://www.youtube.com/@Maxmudbekuz) every week.
 
 <details>
 <summary><b>🇺🇿 O'zbekcha</b></summary>
@@ -55,7 +66,9 @@ Turizm va mehmonxonalar uchun ko'p tilli saytlar, biznesni boshqarish tizimlari 
 - **Savdo Boshqaruv**: do'konlar uchun savdo va ombor boshqaruv tizimi
 - **Universitet KPI tizimi**: universitet xodimlarining KPI ko'rsatkichlarini boshqarish
 
-Hamkorlik uchun [Telegram](https://t.me/Mrclaudecode) yoki [email](mailto:miraclecampchat@gmail.com) orqali yozing.
+Hozir JavaScript'ni chuqur o'rganyapman: [36 kunlik JavaScript challenji](https://github.com/maxmudbekuz/36-day-javascript-challenge), har kuni 10 ta [Codewars](https://github.com/maxmudbekuz/CodeWars) masalasi va [50 kunda 50 ta loyiha](https://github.com/maxmudbekuz/50-projects-in-50-days). O'rganganlarimni [YouTube](https://www.youtube.com/@Maxmudbekuz)'da o'zbek tilida tushuntiraman.
+
+Hamkorlik uchun [Telegram](https://t.me/Maxmudbek_jumaniyazov) yoki [email](mailto:miraclecampchat@gmail.com) orqali yozing.
 
 </details>
 
@@ -64,10 +77,10 @@ Hamkorlik uchun [Telegram](https://t.me/Mrclaudecode) yoki [email](mailto:miracl
 ### 📊 GitHub stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Mr-uzbek&locale=en&mode=daily&theme=dracula&border_radius=5" height="150" alt="GitHub streak">
-  <img src="https://raw.githubusercontent.com/Mr-uzbek/Mr-uzbek/languages-output/languages.svg" height="150" alt="Top languages">
+  <img src="https://streak-stats.demolab.com?user=maxmudbekuz&locale=en&mode=daily&theme=dracula&border_radius=5" height="150" alt="GitHub streak">
+  <img src="https://raw.githubusercontent.com/maxmudbekuz/maxmudbekuz/languages-output/languages.svg" height="150" alt="Top languages">
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Mr-uzbek/Mr-uzbek/snake-output/snake.svg" alt="Contribution snake">
+  <img src="https://raw.githubusercontent.com/maxmudbekuz/maxmudbekuz/snake-output/snake.svg" alt="Contribution snake">
 </p>
