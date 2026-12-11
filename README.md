@@ -43,11 +43,10 @@
 
 | Challenge | What I do every day |
 |---|---|
-| **[36-Day JavaScript Challenge](https://github.com/maxmudbekuz/36-day-javascript-challenge)** | The Complete JavaScript Course, 8 hours a day: code, exercises and notes |
-| **[Codewars](https://github.com/maxmudbekuz/CodeWars)** | 10 katas a day, solved on my own |
-| **[50 Projects in 50 Days](https://github.com/maxmudbekuz/50-projects-in-50-days)** | One HTML, CSS & JavaScript mini project every day |
+| **[36-Stage JavaScript Challenge](https://github.com/maxmudbekuz/36-day-javascript-challenge)** | The Complete JavaScript Course alongside work, ~4–5 hours a day: code, exercises and notes (Dec 12 → Feb 21) |
+| **[Codewars](https://github.com/maxmudbekuz/CodeWars)** | 3 katas a day, solved on my own (Dec 12 → Feb 21) |
 
-I explain what I learn in Uzbek on [YouTube](https://www.youtube.com/@Maxmudbekuz) every week.
+Next, after the course: [50 Projects in 50 Days](https://github.com/maxmudbekuz/50-projects-in-50-days) and explaining what I learned in Uzbek on [YouTube](https://www.youtube.com/@Maxmudbekuz).
 
 <details>
 <summary><b>🇺🇿 O'zbekcha</b></summary>
@@ -66,7 +65,7 @@ Turizm va mehmonxonalar uchun ko'p tilli saytlar, biznesni boshqarish tizimlari 
 - **Savdo Boshqaruv**: do'konlar uchun savdo va ombor boshqaruv tizimi
 - **Universitet KPI tizimi**: universitet xodimlarining KPI ko'rsatkichlarini boshqarish
 
-Hozir JavaScript'ni chuqur o'rganyapman: [36 kunlik JavaScript challenji](https://github.com/maxmudbekuz/36-day-javascript-challenge), har kuni 10 ta [Codewars](https://github.com/maxmudbekuz/CodeWars) masalasi va [50 kunda 50 ta loyiha](https://github.com/maxmudbekuz/50-projects-in-50-days). O'rganganlarimni [YouTube](https://www.youtube.com/@Maxmudbekuz)'da o'zbek tilida tushuntiraman.
+Hozir ish bilan birga JavaScript'ni chuqur o'rganyapman: [36 bosqichli JavaScript challenji](https://github.com/maxmudbekuz/36-day-javascript-challenge) va har kuni 3 ta [Codewars](https://github.com/maxmudbekuz/CodeWars) masalasi (12-dekabr → 21-fevral). Kursdan keyin — [50 kunda 50 ta loyiha](https://github.com/maxmudbekuz/50-projects-in-50-days) va [YouTube](https://www.youtube.com/@Maxmudbekuz)'da o'zbek tilida videolar.
 
 Hamkorlik uchun [Telegram](https://t.me/Maxmudbek_jumaniyazov) yoki [email](mailto:miraclecampchat@gmail.com) orqali yozing.
 
